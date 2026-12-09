@@ -131,7 +131,7 @@ As for the emotional side of it, life's a roller coaster. Good stress management
 
 – shilman
 
-I've been there. I built React Async (https://react-async.com/). It's kind-of popular. But [React Query](https://react-query.tanstack.com/) blew it away. Where do I cry? In a Discord Q&A. Also I contacted some devs that are building similar things, in an effort to collaborate. In the end we had good talks, I made some friends and we went our own ways.
+I've been there. I built React Async (https://react-async.com/). It's kind-of popular. But [React Query](https://tanstack.com/query/latest) blew it away. Where do I cry? In a Discord Q&A. Also I contacted some devs that are building similar things, in an effort to collaborate. In the end we had good talks, I made some friends and we went our own ways.
 
 – ghengeveld
 
